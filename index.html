@@ -51,9 +51,9 @@
         }
         
         .phoenix-logo {
-            width: 150px;
-            height: 150px;
-            margin-bottom: 2rem;
+            width: 100px;
+            height: 100px;
+            margin-bottom: 1.5rem;
             animation: flyUp 3.5s ease 1.5s forwards;
         }
         
@@ -79,7 +79,7 @@
         }
         
         .splash-text {
-            font-size: 1.5rem;
+            font-size: 1.2rem;
             color: var(--secondary-color);
             font-weight: 300;
             letter-spacing: 2px;
@@ -134,11 +134,11 @@
         .logo {
             display: flex;
             align-items: center;
-            gap: 15px;
+            gap: 10px;
         }
         
         .logo-img {
-            height: 50px;
+            height: 40px;
         }
         
         .logo-img img {
@@ -147,7 +147,7 @@
         }
         
         .logo h1 {
-            font-size: 1.8rem;
+            font-size: 1.4rem;
             background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -157,7 +157,7 @@
         .nav-links {
             display: flex;
             list-style: none;
-            gap: 30px;
+            gap: 20px;
         }
         
         .nav-links a {
@@ -167,6 +167,7 @@
             transition: all 0.3s;
             position: relative;
             padding: 5px 0;
+            font-size: 0.9rem;
         }
         
         .nav-links a::after {
@@ -195,12 +196,13 @@
             color: white;
             font-size: 1.5rem;
             cursor: pointer;
+            z-index: 101;
         }
         
         .container {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 2rem;
+            padding: 1rem;
         }
         
         .hero {
@@ -209,9 +211,9 @@
             background-position: center;
             color: white;
             text-align: center;
-            padding: 8rem 2rem;
+            padding: 4rem 1.5rem;
             border-radius: 15px;
-            margin-bottom: 4rem;
+            margin-bottom: 3rem;
             position: relative;
             overflow: hidden;
             animation: fadeIn 1.5s ease;
@@ -234,7 +236,7 @@
         }
         
         .hero h2 {
-            font-size: 3.5rem;
+            font-size: 2rem;
             margin-bottom: 1.5rem;
             animation: slideInFromLeft 1s ease;
             text-shadow: 0 2px 10px rgba(0,0,0,0.5);
@@ -252,11 +254,11 @@
         }
         
         .hero p {
-            font-size: 1.3rem;
+            font-size: 1rem;
             max-width: 700px;
-            margin: 0 auto 3rem;
+            margin: 0 auto 2rem;
             animation: slideInFromRight 1s ease;
-            line-height: 1.8;
+            line-height: 1.6;
         }
         
         @keyframes slideInFromRight {
@@ -274,7 +276,7 @@
             display: inline-block;
             background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
             color: white;
-            padding: 1rem 2rem;
+            padding: 0.8rem 1.5rem;
             border: none;
             border-radius: 50px;
             text-decoration: none;
@@ -285,6 +287,7 @@
             overflow: hidden;
             box-shadow: 0 5px 15px rgba(0,0,0,0.3);
             animation: fadeIn 1s ease 0.5s both;
+            font-size: 0.9rem;
         }
         
         .btn::before {
@@ -309,13 +312,13 @@
         
         .section-title {
             text-align: center;
-            margin-bottom: 3rem;
+            margin-bottom: 2rem;
             position: relative;
             animation: fadeIn 1s ease;
         }
         
         .section-title h2 {
-            font-size: 2.5rem;
+            font-size: 1.8rem;
             margin-bottom: 1rem;
             background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
             -webkit-background-clip: text;
@@ -325,7 +328,7 @@
         .section-title::after {
             content: '';
             display: block;
-            width: 80px;
+            width: 60px;
             height: 4px;
             background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
             margin: 10px auto;
@@ -334,9 +337,9 @@
         
         .about-content {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 3rem;
-            margin-bottom: 5rem;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
         }
         
         .about-text {
@@ -345,15 +348,15 @@
         }
         
         .about-text h3 {
-            font-size: 1.8rem;
-            margin-bottom: 1.5rem;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
             color: var(--secondary-color);
         }
         
         .about-text p {
             margin-bottom: 1.5rem;
-            line-height: 1.8;
-            font-size: 1.1rem;
+            line-height: 1.6;
+            font-size: 1rem;
         }
         
         .about-image {
@@ -388,15 +391,15 @@
         
         .features {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-bottom: 5rem;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
         }
         
         .feature-card {
             background: rgba(255, 255, 255, 0.05);
             backdrop-filter: blur(10px);
-            padding: 2.5rem 2rem;
+            padding: 2rem 1.5rem;
             border-radius: 15px;
             text-align: center;
             transition: all 0.3s;
@@ -434,37 +437,37 @@
         }
         
         .feature-icon {
-            font-size: 3rem;
-            margin-bottom: 1.5rem;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
             background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
         
         .feature-card h3 {
-            font-size: 1.5rem;
+            font-size: 1.3rem;
             margin-bottom: 1rem;
             color: var(--light-color);
         }
         
         .feature-card p {
-            line-height: 1.7;
+            line-height: 1.6;
             color: rgba(255, 255, 255, 0.8);
+            font-size: 0.95rem;
         }
         
         .game-section {
             text-align: center;
-            margin-bottom: 5rem;
+            margin-bottom: 3rem;
             animation: fadeIn 1s ease;
         }
         
         .game-card {
             background: rgba(255, 255, 255, 0.05);
             backdrop-filter: blur(10px);
-            padding: 3rem;
+            padding: 2rem;
             border-radius: 15px;
             border: 1px solid rgba(255, 255, 255, 0.1);
-            max-width: 600px;
             margin: 0 auto;
             box-shadow: 0 10px 30px rgba(0,0,0,0.3);
             transition: all 0.3s;
@@ -476,69 +479,65 @@
         }
         
         .game-icon {
-            font-size: 4rem;
-            margin-bottom: 1.5rem;
+            font-size: 3rem;
+            margin-bottom: 1rem;
             background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
         
         .game-card h3 {
-            font-size: 2rem;
+            font-size: 1.5rem;
             margin-bottom: 1rem;
             color: var(--light-color);
         }
         
         .game-card p {
-            margin-bottom: 2rem;
-            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
             color: rgba(255, 255, 255, 0.8);
+            font-size: 0.95rem;
         }
         
-        .contact-form {
+        .contact-section {
+            text-align: center;
+            margin-bottom: 3rem;
+            animation: fadeIn 1s ease;
+        }
+        
+        .contact-info {
             background: rgba(255, 255, 255, 0.05);
             backdrop-filter: blur(10px);
-            padding: 3rem;
+            padding: 2rem;
             border-radius: 15px;
-            margin-bottom: 5rem;
+            margin-bottom: 3rem;
             border: 1px solid rgba(255, 255, 255, 0.1);
             animation: fadeIn 1s ease;
         }
         
-        .form-group {
+        .contact-info h3 {
+            font-size: 1.5rem;
             margin-bottom: 1.5rem;
+            color: var(--secondary-color);
         }
         
-        .form-group label {
-            display: block;
-            margin-bottom: 0.5rem;
-            font-weight: 500;
-            color: var(--light-color);
-        }
-        
-        .form-group input,
-        .form-group textarea {
-            width: 100%;
-            padding: 1rem;
+        .email-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
             background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            border-radius: 8px;
-            font-size: 1rem;
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
             color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
             transition: all 0.3s;
+            margin-top: 1rem;
         }
         
-        .form-group input:focus,
-        .form-group textarea:focus {
-            border-color: var(--secondary-color);
-            box-shadow: 0 0 0 2px rgba(45, 140, 255, 0.3);
-            outline: none;
-            background: rgba(255, 255, 255, 0.15);
-        }
-        
-        .form-group textarea {
-            min-height: 150px;
-            resize: vertical;
+        .email-link:hover {
+            background: rgba(45, 140, 255, 0.3);
+            transform: translateY(-3px);
         }
         
         /* Oyun Modalı */
@@ -556,6 +555,7 @@
             opacity: 0;
             visibility: hidden;
             transition: all 0.3s ease;
+            padding: 1rem;
         }
         
         .game-modal.active {
@@ -566,11 +566,11 @@
         .game-modal-content {
             background: linear-gradient(135deg, #0d1424 0%, #1a2b4c 100%);
             border-radius: 15px;
-            width: 90%;
-            max-width: 800px;
+            width: 100%;
+            max-width: 500px;
             max-height: 90vh;
             overflow-y: auto;
-            padding: 2rem;
+            padding: 1.5rem;
             position: relative;
             box-shadow: 0 10px 30px rgba(0,0,0,0.5);
             border: 1px solid rgba(255, 255, 255, 0.1);
@@ -598,6 +598,7 @@
             align-items: center;
             justify-content: center;
             transition: all 0.3s;
+            z-index: 1001;
         }
         
         .close-modal:hover {
@@ -607,16 +608,16 @@
         .game-screen {
             background: #0a0f1f;
             color: white;
-            padding: 2rem;
+            padding: 1.5rem;
             border-radius: 10px;
-            min-height: 400px;
+            min-height: 350px;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             position: relative;
             overflow: hidden;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1rem;
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
         
@@ -624,7 +625,7 @@
             color: var(--secondary-color);
             margin-bottom: 1rem;
             text-align: center;
-            font-size: 1.8rem;
+            font-size: 1.5rem;
         }
         
         .game-instructions {
@@ -632,6 +633,7 @@
             text-align: center;
             color: rgba(255, 255, 255, 0.8);
             line-height: 1.6;
+            font-size: 0.9rem;
         }
         
         .game-input {
@@ -642,7 +644,7 @@
         
         .game-input input {
             width: 100%;
-            padding: 1rem;
+            padding: 0.8rem;
             background: rgba(255, 255, 255, 0.1);
             border: 1px solid rgba(255, 255, 255, 0.2);
             border-radius: 8px;
@@ -660,7 +662,7 @@
             display: flex;
             justify-content: space-between;
             width: 100%;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1rem;
             background: rgba(0, 0, 0, 0.3);
             padding: 1rem;
             border-radius: 8px;
@@ -671,28 +673,28 @@
         }
         
         .stat-value {
-            font-size: 1.5rem;
+            font-size: 1.3rem;
             font-weight: bold;
             color: var(--secondary-color);
         }
         
         .stat-label {
-            font-size: 0.9rem;
+            font-size: 0.8rem;
             color: rgba(255, 255, 255, 0.7);
         }
         
         #game-canvas {
             width: 100%;
-            height: 300px;
+            height: 250px;
             background: #050913;
             border-radius: 8px;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1rem;
             border: 1px solid rgba(255, 255, 255, 0.1);
             touch-action: none;
         }
         
         .mobile-controls {
-            display: none;
+            display: grid;
             grid-template-columns: repeat(3, 1fr);
             grid-template-rows: repeat(2, 1fr);
             gap: 10px;
@@ -706,8 +708,8 @@
             border: 1px solid rgba(255, 255, 255, 0.2);
             border-radius: 8px;
             color: white;
-            font-size: 1.5rem;
-            padding: 1rem;
+            font-size: 1.2rem;
+            padding: 0.8rem;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -748,31 +750,32 @@
         }
         
         .leaderboard {
-            margin-top: 2rem;
+            margin-top: 1.5rem;
         }
         
         .leaderboard h3 {
-            margin-bottom: 1.5rem;
+            margin-bottom: 1rem;
             color: var(--secondary-color);
             text-align: center;
-            font-size: 1.5rem;
+            font-size: 1.3rem;
         }
         
         .leaderboard-list {
             list-style: none;
-            max-height: 300px;
+            max-height: 200px;
             overflow-y: auto;
             background: rgba(0, 0, 0, 0.3);
             border-radius: 8px;
-            padding: 1rem;
+            padding: 0.8rem;
         }
         
         .leaderboard-item {
             display: flex;
             justify-content: space-between;
-            padding: 0.8rem 1rem;
+            padding: 0.6rem 0.8rem;
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
             transition: background-color 0.3s;
+            font-size: 0.9rem;
         }
         
         .leaderboard-item:last-child {
@@ -790,12 +793,12 @@
         .leaderboard-rank {
             font-weight: bold;
             color: var(--secondary-color);
-            min-width: 30px;
+            min-width: 25px;
         }
         
         .leaderboard-name {
             flex-grow: 1;
-            margin: 0 1rem;
+            margin: 0 0.8rem;
         }
         
         .leaderboard-score {
@@ -807,15 +810,15 @@
             display: inline-flex;
             align-items: center;
             gap: 5px;
-            font-size: 0.8rem;
+            font-size: 0.7rem;
             color: var(--success-color);
             margin-left: 10px;
         }
         
         .online-indicator::before {
             content: '';
-            width: 8px;
-            height: 8px;
+            width: 6px;
+            height: 6px;
             background: var(--success-color);
             border-radius: 50%;
             animation: pulse 2s infinite;
@@ -851,7 +854,7 @@
             background: rgba(13, 20, 36, 0.9);
             color: white;
             text-align: center;
-            padding: 3rem 2rem;
+            padding: 2rem 1rem;
             margin-top: 2rem;
             animation: fadeIn 1s ease;
         }
@@ -862,8 +865,8 @@
         }
         
         .footer-logo {
-            height: 60px;
-            margin-bottom: 1.5rem;
+            height: 50px;
+            margin-bottom: 1rem;
         }
         
         .footer-logo img {
@@ -874,20 +877,20 @@
         .social-links {
             display: flex;
             justify-content: center;
-            gap: 1.5rem;
-            margin: 2rem 0;
+            gap: 1rem;
+            margin: 1.5rem 0;
         }
         
         .social-links a {
             display: flex;
             align-items: center;
             justify-content: center;
-            width: 50px;
-            height: 50px;
+            width: 45px;
+            height: 45px;
             background: rgba(255, 255, 255, 0.1);
             border-radius: 50%;
             color: white;
-            font-size: 1.5rem;
+            font-size: 1.3rem;
             transition: all 0.3s;
         }
         
@@ -897,36 +900,42 @@
         }
         
         .footer-bottom {
-            margin-top: 2rem;
-            padding-top: 2rem;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
             color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
         }
         
-        @media (max-width: 768px) {
+        @media (min-width: 768px) {
+            .phoenix-logo {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .splash-text {
+                font-size: 1.5rem;
+            }
+            
+            .logo h1 {
+                font-size: 1.8rem;
+            }
+            
             .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                width: 100%;
-                background: rgba(13, 20, 36, 0.95);
-                flex-direction: column;
-                padding: 1rem;
-                text-align: center;
-                box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+                gap: 30px;
             }
             
-            .nav-links.active {
-                display: flex;
+            .nav-links a {
+                font-size: 1rem;
             }
             
-            .mobile-menu-btn {
-                display: block;
+            .container {
+                padding: 2rem;
             }
             
-            .about-content {
-                grid-template-columns: 1fr;
+            .hero {
+                padding: 6rem 2rem;
+                margin-bottom: 4rem;
             }
             
             .hero h2 {
@@ -934,24 +943,173 @@
             }
             
             .hero p {
-                font-size: 1.1rem;
+                font-size: 1.2rem;
             }
             
-            .contact-form {
-                padding: 2rem 1.5rem;
+            .btn {
+                padding: 1rem 2rem;
+                font-size: 1rem;
             }
             
-            .game-stats {
-                flex-direction: column;
-                gap: 1rem;
+            .section-title h2 {
+                font-size: 2.2rem;
             }
             
-            .mobile-controls {
-                display: grid;
+            .about-content {
+                grid-template-columns: 1fr 1fr;
+                gap: 3rem;
+                margin-bottom: 5rem;
+            }
+            
+            .about-text h3 {
+                font-size: 1.6rem;
+            }
+            
+            .about-text p {
+                font-size: 1.05rem;
+            }
+            
+            .features {
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 2rem;
+                margin-bottom: 5rem;
+            }
+            
+            .feature-card {
+                padding: 2.5rem 2rem;
+            }
+            
+            .feature-icon {
+                font-size: 3rem;
+            }
+            
+            .feature-card h3 {
+                font-size: 1.5rem;
+            }
+            
+            .game-section {
+                margin-bottom: 5rem;
+            }
+            
+            .game-card {
+                padding: 3rem;
+                max-width: 600px;
+            }
+            
+            .game-icon {
+                font-size: 4rem;
+            }
+            
+            .game-card h3 {
+                font-size: 2rem;
+            }
+            
+            .contact-section {
+                margin-bottom: 5rem;
+            }
+            
+            .contact-info {
+                padding: 3rem;
+            }
+            
+            .contact-info h3 {
+                font-size: 1.8rem;
             }
             
             .game-modal-content {
-                padding: 1.5rem;
+                padding: 2rem;
+                max-width: 700px;
+            }
+            
+            .game-screen {
+                padding: 2rem;
+                min-height: 400px;
+                margin-bottom: 1.5rem;
+            }
+            
+            .game-title {
+                font-size: 1.8rem;
+            }
+            
+            #game-canvas {
+                height: 300px;
+            }
+            
+            .game-stats {
+                flex-direction: row;
+            }
+            
+            .stat-value {
+                font-size: 1.5rem;
+            }
+            
+            .leaderboard {
+                margin-top: 2rem;
+            }
+            
+            .leaderboard h3 {
+                font-size: 1.5rem;
+            }
+            
+            .leaderboard-list {
+                max-height: 300px;
+            }
+            
+            .leaderboard-item {
+                font-size: 1rem;
+            }
+            
+            .mobile-controls {
+                display: none;
+            }
+            
+            footer {
+                padding: 3rem 2rem;
+            }
+            
+            .footer-logo {
+                height: 60px;
+            }
+            
+            .social-links a {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 767px) {
+            .nav-links {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100vh;
+                background: rgba(13, 20, 36, 0.98);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 2rem;
+                text-align: center;
+                z-index: 99;
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .nav-links a {
+                font-size: 1.2rem;
+                padding: 0.5rem 1rem;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .mobile-menu-btn.active i::before {
+                content: "\f00d";
             }
         }
     </style>
@@ -960,7 +1118,6 @@
     <!-- Açılış Ekranı -->
     <div id="splash-screen">
         <div class="phoenix-logo">
-            <!-- Anka kuşu logosu buraya gelecek -->
             <img src="https://image2url.com/images/1760796139857-ce5057b4-a022-482f-9acd-bbddfda6d9d9.png" alt="Codex Core Phoenix Logo">
         </div>
         <div class="splash-text">CODE X CORE</div>
@@ -1014,8 +1171,8 @@
                 <!-- Oyun Bitiş Ekranı -->
                 <div class="game-state game-finished" id="game-finished">
                     <h3 class="game-title">Oyun Bitti!</h3>
-                    <div id="final-score" style="font-size: 2rem; margin: 1rem 0; color: var(--accent-color);"></div>
-                    <p style="margin-bottom: 2rem;">Skorunuz liderlik tablosuna eklendi!</p>
+                    <div id="final-score" style="font-size: 1.8rem; margin: 1rem 0; color: var(--accent-color);"></div>
+                    <p style="margin-bottom: 1.5rem; font-size: 0.9rem;">Skorunuz liderlik tablosuna eklendi!</p>
                 </div>
             </div>
             
@@ -1034,7 +1191,6 @@
         <nav>
             <div class="logo">
                 <div class="logo-img">
-                    <!-- Codex Core yazılı logo buraya gelecek -->
                     <img src="https://image2url.com/images/1760796930903-2dc74ef2-bdc6-4dcb-852a-dad852356f94.png" alt="Codex Core Logo">
                 </div>
                 <h1>CODEX CORE</h1>
@@ -1115,30 +1271,17 @@
             </div>
         </section>
 
-        <section id="contact" class="contact">
+        <section id="contact" class="contact-section">
             <div class="section-title">
                 <h2>Bize Ulaşın</h2>
             </div>
-            <div class="contact-form">
-                <form id="contact-form">
-                    <div class="form-group">
-                        <label for="name">Adınız Soyadınız</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">E-posta Adresiniz</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="subject">Konu</label>
-                        <input type="text" id="subject" name="subject" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Mesajınız</label>
-                        <textarea id="message" name="message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn">Gönder</button>
-                </form>
+            <div class="contact-info">
+                <h3>Bizimle İletişime Geçin</h3>
+                <p>Codex Core topluluğuna katılmak veya sorularınız için bize e-posta gönderebilirsiniz.</p>
+                <a href="mailto:251903021@alparslan.edu.tr" class="email-link">
+                    <i class="fas fa-envelope"></i>
+                    251903021@alparslan.edu.tr
+                </a>
             </div>
         </section>
     </div>
@@ -1163,17 +1306,17 @@
     </footer>
 
     <script>
-        // Firebase konfigürasyonu - BURAYA KENDİ FIREBASE AYARLARINIZI EKLEYİN
-    const firebaseConfig = {
-  apiKey: "AIzaSyAiPtQxPbkwtD_YvTfZsCfXQQCvgCMScuc",
-  authDomain: "ves-855e2.firebaseapp.com",
-  databaseURL: "https://ves-855e2-default-rtdb.firebaseio.com",
-  projectId: "ves-855e2",
-  storageBucket: "ves-855e2.appspot.com",
-  messagingSenderId: "19187502247",
-  appId: "1:19187502247:web:be5bb9490c3508e6579f82",
-  measurementId: "G-9M32NRMW15"
-};
+        // Firebase konfigürasyonu
+        const firebaseConfig = {
+            apiKey: "AIzaSyAiPtQxPbkwtD_YvTfZsCfXQQCvgCMScuc",
+            authDomain: "ves-855e2.firebaseapp.com",
+            databaseURL: "https://ves-855e2-default-rtdb.firebaseio.com",
+            projectId: "ves-855e2",
+            storageBucket: "ves-855e2.appspot.com",
+            messagingSenderId: "19187502247",
+            appId: "1:19187502247:web:be5bb9490c3508e6579f82",
+            measurementId: "G-9M32NRMW15"
+        };
 
         // Firebase'i başlat
         firebase.initializeApp(firebaseConfig);
@@ -1361,10 +1504,22 @@
                 document.addEventListener('keydown', handleKeyDown);
                 
                 // Mobil kontroller
-                mobileUp.addEventListener('touchstart', () => changeDirection('up'));
-                mobileDown.addEventListener('touchstart', () => changeDirection('down'));
-                mobileLeft.addEventListener('touchstart', () => changeDirection('left'));
-                mobileRight.addEventListener('touchstart', () => changeDirection('right'));
+                mobileUp.addEventListener('touchstart', (e) => {
+                    e.preventDefault();
+                    changeDirection('up');
+                });
+                mobileDown.addEventListener('touchstart', (e) => {
+                    e.preventDefault();
+                    changeDirection('down');
+                });
+                mobileLeft.addEventListener('touchstart', (e) => {
+                    e.preventDefault();
+                    changeDirection('left');
+                });
+                mobileRight.addEventListener('touchstart', (e) => {
+                    e.preventDefault();
+                    changeDirection('right');
+                });
             }
             
             // Oyun döngüsü
@@ -1619,22 +1774,21 @@
                 playerNameInput.value = '';
             }
             
-            // İletişim formu işleme
-            const contactForm = document.getElementById('contact-form');
-            contactForm.addEventListener('submit', function(e) {
-                e.preventDefault();
-                
-                // Burada form verilerini işleyebilirsiniz (email gönderme, veritabanına kaydetme vb.)
-                alert('Mesajınız başarıyla gönderildi! En kısa sürede size dönüş yapacağız.');
-                contactForm.reset();
-            });
-            
             // Mobil menü
             const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
             const navLinks = document.querySelector('.nav-links');
             
             mobileMenuBtn.addEventListener('click', function() {
                 navLinks.classList.toggle('active');
+                mobileMenuBtn.classList.toggle('active');
+            });
+            
+            // Mobil menüde linklere tıklandığında menüyü kapat
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', function() {
+                    navLinks.classList.remove('active');
+                    mobileMenuBtn.classList.remove('active');
+                });
             });
         });
     </script>
